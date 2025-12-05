@@ -1,0 +1,1 @@
+juan = [pablo**2 for pablo in range(10)]
